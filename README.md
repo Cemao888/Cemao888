@@ -46,6 +46,6 @@
 |---|---|---|
 | [CodeMan](https://github.com/Cemao888/CodeMan) | Educational Pac-Man-style game with Java, Spring Boot and PostgreSQL | Led a 5-person team, created and reviewed UML diagrams, ran tests and oversaw the test plan |
 | [Picas y Fijas](https://github.com/Cemao888/picasyfijas) | Two-player number guessing game: REST service with FastAPI, Docker and Kubernetes | Wrote and simplified parts of the backend and frontend, prepared the documentation |
-| Aquaculture logistics optimizer *(private)* | Web app that optimizes a logistics network, with FastAPI, React and Supabase | Programmed a genetic algorithm, a linear programming model and data management |
+| [Aquaculture logistics optimizer](https://github.com/Cemao888/optimizacion-acuicola-meta) | Web app that optimizes a logistics network, with FastAPI, React and Supabase | Programmed a genetic algorithm, a linear programming model and data management |
 
 Most of my current work is in private repositories.
