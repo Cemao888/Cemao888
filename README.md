@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm César Mauricio Pérez</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&size=24&duration=3500&pause=900&color=F49A8C&center=true&vCenter=true&width=600&height=50&lines=Software+Developer+at+Enciso+Systems;Python+%7C+FastAPI+%7C+React+%7C+TypeScript;Systems+Engineering+Student" alt="Software Developer at Enciso Systems. Python, FastAPI, React, TypeScript. Systems Engineering Student">
+  <img src="badges/typing.svg" alt="Software Developer at Enciso Systems. Python, FastAPI, React, TypeScript. Systems Engineering Student">
 </p>
 
 <p align="center">
