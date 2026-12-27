@@ -1,12 +1,12 @@
 <h1 align="center">Hi, I'm César Mauricio Pérez</h1>
 
 <p align="center">
-  <img src="badges/typing.svg" alt="Software Developer at Enciso Systems. Python, FastAPI, React, TypeScript. Systems Engineering Student">
+  <img src="icons/typing.svg" alt="Software Developer at Enciso Systems. Python, FastAPI, React, TypeScript. Systems Engineering Student">
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/cemao-perez"><img src="badges/linkedin.svg" alt="LinkedIn"></a>
-  <a href="mailto:cesarmauriciops@gmail.com"><img src="badges/email.svg" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/cemao-perez"><img src="icons/linkedin.svg" alt="LinkedIn"></a>
+  <a href="mailto:cesarmauriciops@gmail.com"><img src="icons/email.svg" alt="Email"></a>
 </p>
 
 ## About me
@@ -20,25 +20,25 @@
 
 **Languages**
 
-![Python](badges/python.svg)
-![TypeScript](badges/typescript.svg)
-![JavaScript](badges/javascript.svg)
-![SQL](badges/sql.svg)
-![Java](badges/java.svg)
-![C++](badges/cpp.svg)
+![Python](icons/python.svg)
+![TypeScript](icons/typescript.svg)
+![JavaScript](icons/javascript.svg)
+![SQL](icons/sql.svg)
+![Java](icons/java.svg)
+![C++](icons/cpp.svg)
 
 **Frameworks and databases**
 
-![FastAPI](badges/fastapi.svg)
-![React](badges/react.svg)
-![PostgreSQL](badges/postgresql.svg)
-![Supabase](badges/supabase.svg)
+![FastAPI](icons/fastapi.svg)
+![React](icons/react.svg)
+![PostgreSQL](icons/postgresql.svg)
+![Supabase](icons/supabase.svg)
 
 **Tools**
 
-![Git](badges/git.svg)
-![Docker](badges/docker.svg)
-![Linux](badges/linux.svg)
+![Git](icons/git.svg)
+![Docker](icons/docker.svg)
+![Linux](icons/linux.svg)
 
 ## Projects
 
